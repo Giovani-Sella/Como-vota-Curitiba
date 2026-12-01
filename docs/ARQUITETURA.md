@@ -86,6 +86,12 @@ deduplica locais em `dadosLocais`
 `atualizarCoresLocais()` → `colorirLocais()` → pontos coloridos (se o toggle de locais estiver ligado)
 `atualizarPainel*()` → painel lateral
 
+## Audiência
+
+GoatCounter no `<head>` de index.html e reportagens/rep1–3.html. A conta (`giovanisella`) é
+compartilhada com giovanisella.com.br; `window.goatcounter.path` prefixa `location.host` no caminho
+para separar os sites no painel. Página nova precisa receber o mesmo bloco.
+
 ## Outros arquivos
 
 - `reportagens/rep1–3.html` — páginas de reportagem; usam os componentes de lista de reportagens e rodapé.
